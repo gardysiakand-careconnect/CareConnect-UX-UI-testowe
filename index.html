@@ -16,7 +16,7 @@
     <nav class="nav">
       <div class="container nav-inner">
         <a class="brand" href="index.html">
-          <span class="brand-mark">CC</span>
+          <img class="brand-logo" src="assets/logo-new.png" alt="Care Connect logo" />
           Care Connect
         </a>
         <div class="nav-links">
@@ -59,36 +59,12 @@
               <button class="btn btn-secondary">Świadczę opiekę</button>
             </div>
           </div>
-          <div class="hero-visual">
-            <svg viewBox="0 0 560 360" role="img" aria-label="Senior z opiekunem" style="width:100%; height:100%;">
-              <defs>
-                <linearGradient id="bgGrad" x1="0" x2="1">
-                  <stop offset="0%" stop-color="#eef7f6"/>
-                  <stop offset="100%" stop-color="#f7f1fb"/>
-                </linearGradient>
-              </defs>
-              <rect x="0" y="0" width="560" height="360" rx="28" fill="url(#bgGrad)"/>
-              <circle cx="420" cy="90" r="60" fill="#ffb759" opacity="0.5"/>
-              <circle cx="110" cy="260" r="70" fill="#5db3bb" opacity="0.25"/>
-
-              <rect x="250" y="190" width="140" height="80" rx="28" fill="#dfe7f2"/>
-              <circle cx="280" cy="178" r="28" fill="#f2d3c4"/>
-              <rect x="255" y="205" width="70" height="60" rx="18" fill="#f4b49b"/>
-              <rect x="315" y="210" width="65" height="50" rx="16" fill="#5db3bb" opacity="0.35"/>
-              <circle cx="360" cy="270" r="26" fill="#bec0dc"/>
-              <circle cx="270" cy="270" r="22" fill="#bec0dc"/>
-              <rect x="390" y="210" width="14" height="70" rx="7" fill="#c4b09f"/>
-
-              <circle cx="185" cy="160" r="26" fill="#f2d3c4"/>
-              <rect x="160" y="185" width="60" height="90" rx="22" fill="#f77a55" opacity="0.9"/>
-              <rect x="140" y="225" width="30" height="70" rx="14" fill="#f2d3c4"/>
-              <rect x="205" y="225" width="30" height="70" rx="14" fill="#f2d3c4"/>
-              <rect x="155" y="270" width="32" height="60" rx="16" fill="#d68e66"/>
-              <rect x="195" y="270" width="32" height="60" rx="16" fill="#d68e66"/>
-              <circle cx="190" cy="130" r="10" fill="#ffb759"/>
-
-              <rect x="60" y="300" width="440" height="6" rx="3" fill="#e6e6ef"/>
-            </svg>
+          <div class="hero-visual side">
+            <img
+              class="hero-illustration"
+              src="assets/img4.png"
+              alt="Seniorzy z opiekunami"
+            />
           </div>
         </div>
       </section>
@@ -97,7 +73,7 @@
         <div class="container split">
           <div class="card soft tint-lilac">
             <h2>Problem</h2>
-            <div class="list">
+            <div class="list problem-list">
               <div class="list-item"><span>!</span>Problem ze znalezieniem sprawdzonej opieki</div>
               <div class="list-item"><span>!</span>Brak jednego, wiarygodnego źródła informacji</div>
               <div class="list-item"><span>!</span>Ukryte koszty</div>
@@ -124,76 +100,86 @@
           <h2>Dla kogo tworzymy Care Connect?</h2>
           <div class="grid-3">
             <div class="card tint-lilac">
-              <div class="icon-pill">01</div>
               <h3>Dla poszukujących opieki</h3>
-              <p>szybkie znalezienie opieki</p>
-              <p>porównanie instytucji senioralnych</p>
-              <p>zweryfikowane dane</p>
-              <p>bezpieczeństwo i spokój</p>
-              <p>oszczędność czasu i pieniędzy</p>
+              <ul class="bullet-list">
+                <li>szybkie znalezienie opieki</li>
+                <li>porównanie instytucji senioralnych</li>
+                <li>zweryfikowane dane</li>
+                <li>bezpieczeństwo i spokój</li>
+                <li>oszczędność czasu i pieniędzy</li>
+              </ul>
             </div>
             <div class="card tint-green" id="dla-opiekunow">
-              <div class="icon-pill">02</div>
               <h3>Dla opiekunów</h3>
-              <p>dostęp do ofert</p>
-              <p>platforma szkoleniowa</p>
-              <p>narzędzia do zarządzania zleceniami</p>
-              <p>budowanie wiarygodności i marki osobistej</p>
-              <p>jasne warunki współpracy</p>
+              <ul class="bullet-list">
+                <li>dostęp do ofert</li>
+                <li>platforma szkoleniowa</li>
+                <li>narzędzia do zarządzania zleceniami</li>
+                <li>budowanie wiarygodności i marki osobistej</li>
+                <li>jasne warunki współpracy</li>
+              </ul>
             </div>
-            <div class="card tint-lilac" id="dla-instytucji">
-              <div class="icon-pill">03</div>
-              <h3>Dla instytucji opiekuńczych</h3>
-              <p>widoczność w skali kraju</p>
-              <p>łatwe zarządzanie zleceniami</p>
-              <p>integracje z systemami zewnętrznymi</p>
-              <p>dedykowany opiekun</p>
+            <div class="card tint-warm" id="dla-instytucji">
+              <h3>Dla instytucji i placówek opiekuńczych</h3>
+              <ul class="bullet-list">
+                <li>widoczność w skali kraju</li>
+                <li>łatwe zarządzanie zleceniami</li>
+                <li>integracje z systemami zewnętrznymi</li>
+                <li>dedykowany opiekun</li>
+              </ul>
             </div>
+          </div>
+          <div class="floating-visual">
+            <img src="assets/img5.png" alt="Sieć opieki i instytucji" />
           </div>
         </div>
       </section>
 
-      <section class="section section-soft">
+      <section class="section">
         <div class="container">
-          <h2>Ogólnopolska baza instytucji opiekuńczych</h2>
+          <h2>Pierwsza w Polsce baza instytucji i placówek opiekuńczych dla seniorów</h2>
           <p>
             Care Connect daje Ci dostęp do ogólnopolskiej bazy instytucji opiekuńczych.
             Znajdź to, co Cię interesuje, zapoznaj się z opiniami i zarezerwuj wizytę.
           </p>
-          <div class="registry-preview">
-            <div class="card">
-              <h3>Filtry</h3>
-              <div class="filter-mock">
-                <div class="filter-chip">Lokalizacja</div>
-                <div class="filter-chip">Typ instytucji</div>
-                <div class="filter-chip">Domy Opieki</div>
-                <div class="filter-chip">DPS (Domy Pomocy Społecznej)</div>
-                <div class="filter-chip">ZOL (Zakłady Opiekuńczo-Lecznicze)</div>
-                <div class="filter-chip">Hospicja</div>
-                <div class="filter-chip">Prywatne i publiczne placówki</div>
+          <div class="registry-layout">
+            <div class="registry-visual">
+              <img src="assets/hero-senior-care.png" alt="Senior z opiekunem" />
+            </div>
+            <div>
+              <div class="registry-preview">
+                <div class="card tint-lilac">
+                  <h3>Filtry</h3>
+                  <div class="filter-mock">
+                    <div class="filter-chip">Lokalizacja</div>
+                    <div class="filter-chip">Typ placówki</div>
+                    <div class="filter-chip">Publiczny / Prywatny</div>
+                    <div class="filter-chip">Wolne miejsca</div>
+                  </div>
+                </div>
+                <div class="registry-cards">
+                  <div class="registry-card tint-green">
+                    <strong>Dom Opieki Złoty Spokój</strong>
+                    <p>Warszawa • Dom Opieki</p>
+                  </div>
+                  <div class="registry-card tint-green">
+                    <strong>DPS Nadzieja</strong>
+                    <p>Poznań • DPS</p>
+                  </div>
+                  <div class="registry-card tint-green">
+                    <strong>Centrum Opiekuńczo-Lecznicze Solaris</strong>
+                    <p>Gdańsk • ZOL</p>
+                  </div>
+                  <div class="registry-card tint-green">
+                    <strong>Hospicjum Domowe Troska</strong>
+                    <p>Kraków • Hospicjum</p>
+                  </div>
+                </div>
+              </div>
+              <div class="registry-cta">
+                <a class="btn btn-primary" href="directory.html">Przeglądaj bazę placówek</a>
               </div>
             </div>
-            <div class="registry-cards">
-              <div class="registry-card">
-                <strong>Dom Opieki Złoty Spokój</strong>
-                <p>Warszawa • Dom Opieki</p>
-              </div>
-              <div class="registry-card">
-                <strong>DPS Nadzieja</strong>
-                <p>Poznań • DPS</p>
-              </div>
-              <div class="registry-card">
-                <strong>Centrum Opiekuńczo-Lecznicze Solaris</strong>
-                <p>Gdańsk • ZOL</p>
-              </div>
-              <div class="registry-card">
-                <strong>Hospicjum Domowe Troska</strong>
-                <p>Kraków • Hospicjum</p>
-              </div>
-            </div>
-          </div>
-          <div class="button-row">
-            <a class="btn btn-primary" href="directory.html">Przeglądaj rejestr instytucji senioralnych</a>
           </div>
         </div>
       </section>
@@ -201,18 +187,21 @@
       <section class="section">
         <div class="container">
           <h2>Jak to działa?</h2>
+          <div class="floating-visual">
+            <img src="assets/img6.png" alt="Senior z opiekunem" />
+          </div>
           <div class="steps">
-            <div class="step">
+            <div class="step tint-green">
               <div class="icon-pill">1</div>
-              <h3>Wyszukaj lub dodaj instytucję</h3>
+              <h3>Wyszukaj opiekuna lub placówkę</h3>
               <p>Wybierz lokalizację, typ placówki i zakres wsparcia.</p>
             </div>
-            <div class="step">
+            <div class="step tint-green">
               <div class="icon-pill">2</div>
               <h3>Porównaj informacje</h3>
               <p>Przeglądaj zweryfikowane dane, opinie i dostępność.</p>
             </div>
-            <div class="step">
+            <div class="step tint-green">
               <div class="icon-pill">3</div>
               <h3>Nawiąż kontakt</h3>
               <p>Skontaktuj się bezpośrednio z instytucją lub opiekunem.</p>
@@ -225,19 +214,19 @@
         <div class="container">
           <h2>Zaufanie i bezpieczeństwo</h2>
           <div class="trust-grid">
-            <div class="card">
+            <div class="card tint-lilac">
               <h3>Wiarygodne źródła danych</h3>
               <p>Współpracujemy z instytucjami i ekspertami w całej Polsce.</p>
             </div>
-            <div class="card">
+            <div class="card tint-lilac">
               <h3>Uporządkowana struktura informacji</h3>
               <p>Wszystko opisane jednym, zrozumiałym językiem.</p>
             </div>
-            <div class="card">
+            <div class="card tint-lilac">
               <h3>Transparentność</h3>
               <p>Jasne warunki i brak ukrytych kosztów.</p>
             </div>
-            <div class="card">
+            <div class="card tint-lilac">
               <h3>Zgodność z RODO</h3>
               <p>Twoje dane są chronione i przechowywane zgodnie z przepisami.</p>
             </div>
@@ -258,6 +247,29 @@
         </div>
       </section>
     </main>
+
+    <section class="footer-links">
+      <div class="container footer-grid">
+        <div>
+          <h4>O nas</h4>
+          <a href="#">Misja i wartości</a>
+        </div>
+        <div>
+          <h4>Dokumenty</h4>
+          <a href="#">Polityka prywatności</a><br />
+          <a href="#">Regulamin</a>
+        </div>
+        <div>
+          <h4>Kontakt</h4>
+          <a href="#">Formularz kontaktowy</a><br />
+          <a href="#">Pomoc</a>
+        </div>
+        <div>
+          <h4>FAQ</h4>
+          <a href="#">Najczęstsze pytania</a>
+        </div>
+      </div>
+    </section>
 
     <footer class="footer">
       <div class="container">

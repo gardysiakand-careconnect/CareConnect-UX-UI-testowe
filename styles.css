@@ -106,6 +106,12 @@ button {
   font-size: 1.1rem;
 }
 
+.brand-logo {
+  height: 32px;
+  width: auto;
+  display: block;
+}
+
 .brand-mark {
   width: 36px;
   height: 36px;
@@ -221,6 +227,7 @@ button {
   border: none;
   cursor: pointer;
   font-weight: 600;
+  text-align: center;
 }
 
 .btn-primary {
@@ -241,13 +248,51 @@ button {
 }
 
 .hero-visual {
-  background: linear-gradient(160deg, rgba(93, 179, 187, 0.2), rgba(190, 192, 220, 0.3));
+  background: transparent;
   border-radius: 24px;
   padding: 32px;
-  box-shadow: var(--shadow);
+  box-shadow: none;
   position: relative;
   overflow: hidden;
   min-height: 320px;
+}
+
+.hero-illustration {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero-visual.side {
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+}
+
+.hero-visual.side .hero-illustration {
+  width: 175%;
+  height: auto;
+  max-width: none;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 1.2em;
+}
+
+.section > .container > p {
+  text-align: center;
+}
+
+.floating-visual {
+  margin: var(--space-6) 0 0;
+  display: grid;
+  place-items: center;
+}
+
+.floating-visual img {
+  width: min(320px, 80%);
+  height: auto;
 }
 
 .hero-visual .orb {
@@ -316,8 +361,20 @@ button {
   background: rgba(190, 192, 220, 0.28);
 }
 
+.tint-warm {
+  background: rgba(255, 183, 89, 0.22);
+}
+
 .card.soft {
   background: rgba(255, 255, 255, 0.85);
+}
+
+.card.soft.tint-lilac {
+  background: rgba(190, 192, 220, 0.28);
+}
+
+.card.soft.tint-green {
+  background: rgba(93, 179, 187, 0.12);
 }
 
 .card h3 {
@@ -365,22 +422,70 @@ button {
   flex-shrink: 0;
 }
 
+.problem-list .list-item span {
+  background: #f05b5b;
+  color: #ffffff;
+}
+
+.bullet-list {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.bullet-list li {
+  margin: 0;
+}
+
 .registry-preview {
   display: grid;
   gap: var(--space-6);
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.registry-layout {
+  display: grid;
+  gap: var(--space-7);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  align-items: stretch;
+}
+
+.registry-layout > div:last-child {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.registry-visual {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
+  min-height: 520px;
+}
+
+.registry-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .filter-mock {
-  display: grid;
+  display: flex;
   gap: 12px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 4px;
 }
 
 .filter-chip {
   padding: 10px 14px;
   border-radius: 12px;
-  background: rgba(93, 179, 187, 0.12);
-  color: #2e6f74;
+  background: rgba(190, 192, 220, 0.4);
+  color: #4a4b6b;
   font-weight: 600;
   font-size: 0.95rem;
 }
@@ -397,6 +502,25 @@ button {
   box-shadow: var(--shadow);
 }
 
+.registry-card.tint-green {
+  background: rgba(93, 179, 187, 0.18);
+}
+
+
+.registry-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-5);
+}
+
+.registry-cta .btn {
+  width: 150%;
+  max-width: 520px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .steps {
   display: grid;
   gap: var(--space-5);
@@ -408,6 +532,10 @@ button {
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.9);
   box-shadow: var(--shadow);
+}
+
+.step.tint-green {
+  background: rgba(93, 179, 187, 0.18);
 }
 
 .trust-grid {
@@ -428,6 +556,31 @@ button {
   padding: var(--space-7) 0;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.footer-links {
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  background: #fffaf7;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  padding: var(--space-7) 0;
+}
+
+.footer-grid h4 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+
+.footer-grid a {
+  color: var(--muted);
+}
+
+.footer-grid a:hover {
+  color: var(--text);
 }
 
 /* Directory page */
