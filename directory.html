@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Baza instytucji - Care Connect</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">CC</span>
+          Care Connect
+        </a>
+        <div class="nav-links">
+          <a href="index.html">Strona główna</a>
+          <a href="directory.html">Baza instytucji</a>
+          <a href="index.html#dla-opiekunow">Dla opiekunów</a>
+          <a href="index.html#dla-instytucji">Dla instytucji</a>
+          <a href="index.html#kontakt">Kontakt</a>
+          <a class="nav-cta" href="index.html#kontakt">Znajdź opiekę</a>
+        </div>
+        <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="mobile-panel" aria-hidden="true">
+        <div class="panel-inner">
+          <a href="index.html">Strona główna</a>
+          <a href="directory.html">Baza instytucji</a>
+          <a href="index.html#dla-opiekunow">Dla opiekunów</a>
+          <a href="index.html#dla-instytucji">Dla instytucji</a>
+          <a href="index.html#kontakt">Kontakt</a>
+          <a class="nav-cta" href="index.html#kontakt">Znajdź opiekę</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="directory-header">
+            <div>
+              <span class="tag">Baza instytucji senioralnych</span>
+              <h1>Ogólnopolska baza instytucji opiekuńczych</h1>
+              <p>
+                Znajdź instytucję, porównaj informacje i skontaktuj się bezpośrednio z
+                wybraną placówką.
+              </p>
+            </div>
+            <div class="button-row">
+              <button class="btn btn-primary">Dodaj instytucję</button>
+              <button class="btn btn-outline">Zamów konsultację</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <div class="mobile-filters">
+            <span class="pill">Lokalizacja</span>
+            <span class="pill">Typ instytucji</span>
+            <span class="pill">Publiczne / Prywatne</span>
+          </div>
+          <div class="directory-layout">
+            <aside class="filters">
+              <div class="filter-group">
+                <label for="location">Lokalizacja</label>
+                <select id="location">
+                  <option>Cała Polska</option>
+                  <option>Mazowieckie</option>
+                  <option>Małopolskie</option>
+                  <option>Pomorskie</option>
+                  <option>Wielkopolskie</option>
+                </select>
+              </div>
+              <div class="filter-group">
+                <label for="type">Typ instytucji</label>
+                <select id="type">
+                  <option>Wszystkie</option>
+                  <option>Domy Opieki</option>
+                  <option>DPS</option>
+                  <option>ZOL</option>
+                  <option>Hospicja</option>
+                </select>
+              </div>
+              <div class="filter-group">
+                <label>Publiczne / Prywatne</label>
+                <div class="pill-row">
+                  <span class="pill">Publiczne</span>
+                  <span class="pill">Prywatne</span>
+                </div>
+              </div>
+            </aside>
+            <div>
+              <div class="card-list">
+                <article class="institution-card">
+                  <span class="badge">Dom Opieki</span>
+                  <h3>Dom Opieki Złoty Spokój</h3>
+                  <p class="meta">Warszawa • Mazowieckie</p>
+                  <p>Nowoczesny ośrodek z opieką 24/7 i terapiami zajęciowymi.</p>
+                  <button class="btn btn-primary">Zobacz szczegóły</button>
+                </article>
+                <article class="institution-card">
+                  <span class="badge">DPS</span>
+                  <h3>DPS Nadzieja</h3>
+                  <p class="meta">Poznań • Wielkopolskie</p>
+                  <p>Placówka z szerokim zapleczem rehabilitacyjnym i wsparciem rodzin.</p>
+                  <button class="btn btn-primary">Zobacz szczegóły</button>
+                </article>
+                <article class="institution-card">
+                  <span class="badge">ZOL</span>
+                  <h3>Centrum Opiekuńczo-Lecznicze Solaris</h3>
+                  <p class="meta">Gdańsk • Pomorskie</p>
+                  <p>Specjalistyczna opieka medyczna, pielęgniarska i rehabilitacyjna.</p>
+                  <button class="btn btn-primary">Zobacz szczegóły</button>
+                </article>
+                <article class="institution-card">
+                  <span class="badge">Hospicjum</span>
+                  <h3>Hospicjum Domowe Troska</h3>
+                  <p class="meta">Kraków • Małopolskie</p>
+                  <p>Wsparcie domowe, psychologiczne i duchowe dla rodzin.</p>
+                  <button class="btn btn-primary">Zobacz szczegóły</button>
+                </article>
+                <article class="institution-card">
+                  <span class="badge">Dom Opieki</span>
+                  <h3>Dom Seniora Spokojna Przystań</h3>
+                  <p class="meta">Wrocław • Dolnośląskie</p>
+                  <p>Kameralny ośrodek z opieką dietetyczną i aktywnościami społecznymi.</p>
+                  <button class="btn btn-primary">Zobacz szczegóły</button>
+                </article>
+                <article class="institution-card">
+                  <span class="badge">DPS</span>
+                  <h3>DPS Brzeg Nadziei</h3>
+                  <p class="meta">Szczecin • Zachodniopomorskie</p>
+                  <p>Wsparcie długoterminowe z programami aktywizującymi.</p>
+                  <button class="btn btn-primary">Zobacz szczegóły</button>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        Care Connect © 2026 • Baza instytucji senioralnych w Polsce
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
